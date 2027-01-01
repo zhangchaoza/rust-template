@@ -1,2 +1,2 @@
 [template]
-sub_templates = ["clap_gitversion", "clap_gitversion_ws"]
+sub_templates = ["clap_gitversion", "clap_gitversion_ws", "clap_gitversion_vws"]

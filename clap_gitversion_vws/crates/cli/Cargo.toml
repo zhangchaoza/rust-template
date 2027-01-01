@@ -1,0 +1,21 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+description.workspace = true
+repository.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+log.workspace = true
+once_cell.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+simplelog.workspace = true
+time.workspace = true
+
+[build-dependencies]
+gitversion_build.workspace = true

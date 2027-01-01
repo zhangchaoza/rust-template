@@ -11,6 +11,8 @@ $templates = @(
     'clap_gitversion_175'
     'clap_gitversion_ws'
     'clap_gitversion_ws_175'
+    'clap_gitversion_vws'
+    'clap_gitversion_vws_175'
 )
 
 # Preflight: required commands.
