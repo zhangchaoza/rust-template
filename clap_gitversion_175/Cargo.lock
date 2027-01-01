@@ -205,9 +205,9 @@ dependencies = [
 
 [[package]]
 name = "gitversion_build"
-version = "0.1.5"
+version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5d160e1229294af80977bdac34266e139056da0277165a494966190fa39632a5"
+checksum = "6629dd43ec6c7d276dc4dc1563389185b10e9693b1f01d7178c462aed7a13721"
 dependencies = [
  "serde",
  "serde_json",
