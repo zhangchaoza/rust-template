@@ -9,12 +9,21 @@ license = "MIT OR Apache-2.0"
 [package.metadata]
 authors = ["{{authors}}"]
 
+[dependencies]
+anyhow.workspace = true
+cli = { path = "crates/cli" }
+
 [workspace]
 members = ["crates/cli"]
 
-[dependencies]
+[workspace.dependencies]
 anyhow = { version = "1.0.86", default-features = false }
-cli = { path = "crates/cli" }
+clap = { version = "4.4.18", default-features = false, features = ["color", "derive", "error-context", "help", "std", "suggestions", "usage"] }
+gitversion_build = "0.1.5"
+log = "0.4.29"
+once_cell = { version = "1.19.0", default-features = false, features = ["std"] }
+serde = { version = "1.0.228", default-features = false, features = ["serde_derive"] }
+simplelog = "0.11.2"
 
 [profile.release]
 opt-level = "z"  # Optimize for size.

@@ -37,6 +37,8 @@ yours -- IJFW will never touch it.
 | BLACKBOARD | Multi-CLI orchestration scratchpad (Pillar B) |
 | DISCIPLINE | Per-domain discipline rules (code \| narrative \| business \| design \| research) |
 
+Write all commit messages in English.
+
 <!-- IJFW-MEMORY-START -->
 Project memory at .ijfw/memory/. Call `ijfw_memory_prelude` for full context.
 <!-- IJFW-MEMORY-END -->
