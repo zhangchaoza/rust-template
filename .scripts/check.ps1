@@ -16,7 +16,7 @@ $templates = @(
 )
 
 # Preflight: required commands.
-foreach ($command in @('pwsh', 'cargo', 'cargo-make', 'gitversion')) {
+foreach ($command in @('pwsh', 'cargo', 'cargo-make', 'dotnet-gitversion')) {
     if (-not (Get-Command $command -ErrorAction SilentlyContinue)) {
         Write-Error "Required command not found: $command"
         exit 1
